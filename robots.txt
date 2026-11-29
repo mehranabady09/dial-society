@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.dialsocietyau.com/sitemap.xml
