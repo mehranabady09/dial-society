@@ -35,8 +35,9 @@ window.CATALOGUE = [
       { name: 'Daytona Black', photo: 'daytona-negro', top: true },
       { name: 'Daytona Panda', photo: 'daytona-panda', top: true },
       { name: 'Daytona Two-Tone', photo: 'daytona-two-tone' },
-      { name: 'Daytona Black (Rubber Strap)', photo: 'daytona-negro--correa-' },
-      { name: 'Daytona Everose', photo: 'daytona-everose' },
+      { name: 'Daytona Tiffany', photo: 'daytona-negro--correa-' },
+      { name: 'Daytona Black (Rubber Strap)', photo: 'daytona-negro-correa' },
+      { name: 'Daytona Chocolate', photo: 'daytona-everose' },
       { name: 'Daytona Platinum', photo: 'daytona-platinum' },
       { name: 'Daytona Silver', photo: 'daytona-silver' }
     ]},
@@ -53,6 +54,7 @@ window.CATALOGUE = [
       { name: 'Day-Date Blue President', photo: 'day-date-blue-presidential', top: true },
       { name: 'Day-Date Blue Diamonds', photo: 'day-date-blue-diamonds' },
       { name: 'Day-Date Ombré', photo: 'day-date-ombr-' },
+      { name: 'Day-Date Chocolate', photo: 'day-date-chocolate', nuevo: true },
       { name: 'Day-Date Green President', photo: 'day-date-verde-president' },
       { name: 'Day-Date Gold', photo: 'day-date-oro', top: true },
       { name: 'Day-Date Ice', photo: 'day-date-ice' },
@@ -95,7 +97,8 @@ window.CATALOGUE = [
       { name: 'Santos White', photo: 'santos-blanco', top: true },
       { name: 'Santos Black', photo: 'santos-negro', top: true },
       { name: 'Santos Two-Tone', photo: 'santos-dos-tonos', top: true },
-      { name: 'Panthère Two-Tone', photo: 'panthere-dos-tonos', top: true }
+      { name: 'Panthère Two-Tone', photo: 'panthere-dos-tonos', top: true },
+      { name: 'Panthère Steel', photo: 'panthere-acero', nuevo: true }
     ]}
   ]},
   { brand: 'Omega', id: 'omega', groups: [
